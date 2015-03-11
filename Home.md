@@ -1,4 +1,4 @@
-Zabbix C# API
+# Zabbix C# API
 
 Zabbix C# API is a library used to comunicate with Zabbix 2.0 or later versions by Json API.
 
